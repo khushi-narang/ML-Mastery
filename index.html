@@ -1,0 +1,947 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ML Mastery - Master Machine Learning from Zero to Hero</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-brain"></i>
+                <span>ML Mastery</span>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active" data-section="home">Home</a>
+                <a href="#learn" class="nav-link" data-section="learn">Learn</a>
+                <a href="#explore" class="nav-link" data-section="explore">Explore</a>
+                <a href="#apply" class="nav-link" data-section="apply">Apply</a>
+                <a href="#progress" class="nav-link" data-section="progress">Progress</a>
+                <a href="#story" class="nav-link" data-section="story">Story</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loading-screen">
+        <div class="loader">
+            <div class="neural-network">
+                <div class="node"></div>
+                <div class="node"></div>
+                <div class="node"></div>
+                <div class="node"></div>
+            </div>
+            <p>Initializing ML Journey...</p>
+        </div>
+    </div>
+
+    <!-- Home Section -->
+    <section id="home" class="section active">
+        <div class="hero-container">
+            <div class="hero-background">
+                <div class="neural-bg"></div>
+            </div>
+            <div class="hero-content">
+                <h1 class="hero-title">Master Machine Learning</h1>
+                <h2 class="hero-subtitle">From Zero to AI Hero</h2>
+                <p class="hero-description">
+                    Embark on a comprehensive journey through Machine Learning. 
+                    Learn fundamentals, explore advanced concepts, and apply knowledge to real-world projects.
+                </p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-number">6</div>
+                        <div class="stat-label">Learning Modules</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">50+</div>
+                        <div class="stat-label">Topics Covered</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">∞</div>
+                        <div class="stat-label">Possibilities</div>
+                    </div>
+                </div>
+                <button class="cta-button" onclick="startJourney()">
+                    <i class="fas fa-rocket"></i>
+                    Start Your Journey
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learn Section -->
+    <section id="learn" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Learn</h2>
+                <p class="section-subtitle">Master the fundamentals and build your ML foundation</p>
+            </div>
+            
+            <div class="learning-path">
+                <div class="module-card getting-started" data-module="getting-started">
+                    <div class="module-header">
+                        <div class="module-icon">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <h3>Getting Started</h3>
+                        <div class="module-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 0%"></div>
+                            </div>
+                            <span class="progress-text">0% Complete</span>
+                        </div>
+                    </div>
+                    <div class="module-content">
+                        <div class="topic-list">
+                            <div class="topic" data-topic="introduction">
+                                <i class="fas fa-book-open"></i>
+                                <span>Introduction to Machine Learning</span>
+                                <div class="topic-status"><i class="fas fa-lock"></i></div>
+                            </div>
+                            <div class="topic" data-topic="what-is-ml">
+                                <i class="fas fa-question-circle"></i>
+                                <span>What is ML</span>
+                                <div class="topic-status"><i class="fas fa-lock"></i></div>
+                            </div>
+                            <div class="topic" data-topic="types">
+                                <i class="fas fa-tags"></i>
+                                <span>Types</span>
+                                <div class="topic-status"><i class="fas fa-lock"></i></div>
+                            </div>
+                            <div class="topic" data-topic="real-world">
+                                <i class="fas fa-globe"></i>
+                                <span>Real-world applications</span>
+                                <div class="topic-status"><i class="fas fa-lock"></i></div>
+                            </div>
+                            <div class="topic" data-topic="environment">
+                                <i class="fas fa-cogs"></i>
+                                <span>Setting up the Environment</span>
+                                <div class="topic-status"><i class="fas fa-lock"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="module-card data-fundamentals" data-module="data-fundamentals">
+                    <div class="module-header">
+                        <div class="module-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h3>Data Fundamentals</h3>
+                        <div class="module-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 0%"></div>
+                            </div>
+                            <span class="progress-text">0% Complete</span>
+                        </div>
+                    </div>
+                    <div class="module-content">
+                        <div class="topic-list">
+                            <div class="topic" data-topic="preprocessing">
+                                <i class="fas fa-filter"></i>
+                                <span>Data Preprocessing</span>
+                                <div class="topic-status"><i class="fas fa-lock"></i></div>
+                            </div>
+                            <div class="topic" data-topic="visualization">
+                                <i class="fas fa-chart-bar"></i>
+                                <span>Data Visualization</span>
+                                <div class="topic-status"><i class="fas fa-lock"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="module-card supervised-learning" data-module="supervised-learning">
+                    <div class="module-header">
+                        <div class="module-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3>Supervised Learning</h3>
+                        <div class="module-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 0%"></div>
+                            </div>
+                            <span class="progress-text">0% Complete</span>
+                        </div>
+                    </div>
+                    <div class="module-content">
+                        <div class="topic-list">
+                            <div class="topic" data-topic="linear-regression">
+                                <i class="fas fa-chart-line"></i>
+                                <span>Linear Regression</span>
+                                <div class="topic-status"><i class="fas fa-lock"></i></div>
+                            </div>
+                            <div class="topic" data-topic="logistic-regression">
+                                <i class="fas fa-project-diagram"></i>
+                                <span>Logistic Regression</span>
+                                <div class="topic-status"><i class="fas fa-lock"></i></div>
+                            </div>
+                            <div class="topic" data-topic="decision-trees">
+                                <i class="fas fa-sitemap"></i>
+                                <span>Decision Trees</span>
+                                <div class="topic-status"><i class="fas fa-lock"></i></div>
+                            </div>
+                            <div class="topic" data-topic="knn">
+                                <i class="fas fa-users"></i>
+                                <span>K-Nearest Neighbors</span>
+                                <div class="topic-status"><i class="fas fa-lock"></i></div>
+                            </div>
+                            <div class="topic" data-topic="svm">
+                                <i class="fas fa-vector-square"></i>
+                                <span>Support Vector Machines</span>
+                                <div class="topic-status"><i class="fas fa-lock"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="module-card model-evaluation" data-module="model-evaluation">
+                    <div class="module-header">
+                        <div class="module-icon">
+                            <i class="fas fa-chart-pie"></i>
+                        </div>
+                        <h3>Model Evaluation & Optimization</h3>
+                        <div class="module-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 0%"></div>
+                            </div>
+                            <span class="progress-text">0% Complete</span>
+                        </div>
+                    </div>
+                    <div class="module-content">
+                        <div class="topic-list">
+                            <div class="topic" data-topic="train-test-split">
+                                <i class="fas fa-random"></i>
+                                <span>Train-Test Split & Cross Validation</span>
+                                <div class="topic-status"><i class="fas fa-lock"></i></div>
+                            </div>
+                            <div class="topic" data-topic="confusion-matrix">
+                                <i class="fas fa-table"></i>
+                                <span>Confusion Matrix</span>
+                                <div class="topic-status"><i class="fas fa-lock"></i></div>
+                            </div>
+                            <div class="topic" data-topic="metrics">
+                                <i class="fas fa-tachometer-alt"></i>
+                                <span>Performance Metrics</span>
+                                <div class="topic-status"><i class="fas fa-lock"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="module-card unsupervised-learning" data-module="unsupervised-learning">
+                    <div class="module-header">
+                        <div class="module-icon">
+                            <i class="fas fa-search"></i>
+                        </div>
+                        <h3>Unsupervised Learning</h3>
+                        <div class="module-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 0%"></div>
+                            </div>
+                            <span class="progress-text">0% Complete</span>
+                        </div>
+                    </div>
+                    <div class="module-content">
+                        <div class="topic-list">
+                            <div class="topic" data-topic="clustering">
+                                <i class="fas fa-project-diagram"></i>
+                                <span>Clustering with K-Means</span>
+                                <div class="topic-status"><i class="fas fa-lock"></i></div>
+                            </div>
+                            <div class="topic" data-topic="hierarchical">
+                                <i class="fas fa-sitemap"></i>
+                                <span>Hierarchical Clustering</span>
+                                <div class="topic-status"><i class="fas fa-lock"></i></div>
+                            </div>
+                            <div class="topic" data-topic="dimensionality">
+                                <i class="fas fa-compress"></i>
+                                <span>Dimensionality Reduction</span>
+                                <div class="topic-status"><i class="fas fa-lock"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="module-card advanced-topics" data-module="advanced-topics">
+                    <div class="module-header">
+                        <div class="module-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h3>Advanced Topics</h3>
+                        <div class="module-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 0%"></div>
+                            </div>
+                            <span class="progress-text">0% Complete</span>
+                        </div>
+                    </div>
+                    <div class="module-content">
+                        <div class="topic-list">
+                            <div class="topic" data-topic="ensemble">
+                                <i class="fas fa-layer-group"></i>
+                                <span>Ensemble Learning</span>
+                                <div class="topic-status"><i class="fas fa-lock"></i></div>
+                            </div>
+                            <div class="topic" data-topic="neural-networks">
+                                <i class="fas fa-brain"></i>
+                                <span>Introduction to Neural Networks</span>
+                                <div class="topic-status"><i class="fas fa-lock"></i></div>
+                            </div>
+                            <div class="topic" data-topic="llm">
+                                <i class="fas fa-language"></i>
+                                <span>Large Language Models</span>
+                                <div class="topic-status"><i class="fas fa-lock"></i></div>
+                            </div>
+                            <div class="topic" data-topic="computer-vision">
+                                <i class="fas fa-eye"></i>
+                                <span>Computer Vision & OpenCV</span>
+                                <div class="topic-status"><i class="fas fa-lock"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Explore Section -->
+    <section id="explore" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Explore</h2>
+                <p class="section-subtitle">Dive deeper into ML concepts with interactive demonstrations</p>
+            </div>
+            
+            <div class="exploration-grid">
+                <div class="explore-card" data-explore="algorithms">
+                    <div class="explore-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Algorithm Playground</h3>
+                    <p>Interactive visualizations of ML algorithms in action</p>
+                    <a class="explore-btn" href="https://playground.tensorflow.org/#activation=tanh&batchSize=10&dataset=circle&regDataset=reg-plane&learningRate=0.03&regularizationRate=0&noise=0&networkShape=4,2&seed=0.48177&showTestData=false&discretize=false&percTrainData=50&x=true&y=true&xTimesY=false&xSquared=false&ySquared=false&cosX=false&sinX=false&cosY=false&sinY=false&collectStats=false&problem=classification&initZero=false&hideText=false" target="_blank" rel="noopener noreferrer">Explore Now</a>
+                </div>
+                
+                <div class="explore-card" data-explore="datasets">
+                    <div class="explore-icon">
+                        <i class="fas fa-table"></i>
+                    </div>
+                    <h3>Dataset Gallery</h3>
+                    <p>Curated beginner-friendly Kaggle datasets — open in new tabs to inspect and download.</p>
+                    <button class="explore-btn" id="open-datasets" aria-expanded="false" aria-controls="dataset-modal">Show Datasets</button>
+
+                    <!-- Dataset Modal (appears above page) -->
+                    <div id="dataset-modal" class="dataset-modal" role="dialog" aria-modal="true" aria-hidden="true"
+                        style="position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,0.6);z-index:1000;">
+                      <div class="dataset-modal-content" style="background:#fff;color:#111;padding:20px;border-radius:8px;max-width:640px;width:92%;box-shadow:0 10px 30px rgba(0,0,0,0.3);">
+                        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+                         <h3 style="margin:0;">Dataset Gallery</h3>
+                         <button class="close-datasets" aria-label="Close dataset gallery" style="background:transparent;border:none;font-size:20px;cursor:pointer;">&times;</button>
+                        </div>
+
+                        <p style="margin-top:0;margin-bottom:12px;">Open datasets in new tabs to inspect and download.</p>
+
+                        <div class="dataset-list-grid" style="display:flex;flex-direction:column;gap:8px;">
+                         <a class="explore-btn" href="https://www.kaggle.com/competitions/titanic" target="_blank" rel="noopener noreferrer">Titanic: ML from Disaster</a>
+                         <a class="explore-btn" href="https://www.kaggle.com/datasets/uciml/iris" target="_blank" rel="noopener noreferrer">Iris Dataset (UCI)</a>
+                         <a class="explore-btn" href="https://www.kaggle.com/competitions/house-prices-advanced-regression-techniques" target="_blank" rel="noopener noreferrer">House Prices: Regression</a>
+                         <a class="explore-btn" href="https://www.kaggle.com/competitions/digit-recognizer" target="_blank" rel="noopener noreferrer">MNIST / Digit Recognizer</a>
+                        </div>
+
+                        <div style="margin-top:16px;text-align:right;">
+                         <button class="explore-btn close-datasets" style="margin-left:8px;">Close</button>
+                        </div>
+                      </div>
+                    </div>
+
+                    <script>
+                      (function () {
+                        var openBtn = document.getElementById('open-datasets');
+                        var modal = document.getElementById('dataset-modal');
+                        var closeButtons = modal.querySelectorAll('.close-datasets');
+
+                        function openModal() {
+                         modal.style.display = 'flex';
+                         modal.setAttribute('aria-hidden', 'false');
+                         openBtn.setAttribute('aria-expanded', 'true');
+                         // move focus to modal close button for accessibility
+                         if (closeButtons[0]) closeButtons[0].focus();
+                        }
+
+                        function closeModal() {
+                         modal.style.display = 'none';
+                         modal.setAttribute('aria-hidden', 'true');
+                         openBtn.setAttribute('aria-expanded', 'false');
+                         openBtn.focus();
+                        }
+
+                        openBtn.addEventListener('click', function () {
+                         // toggle behavior
+                         if (modal.style.display === 'flex') {
+                           closeModal();
+                         } else {
+                           openModal();
+                         }
+                        });
+
+                        closeButtons.forEach(function (btn) {
+                         btn.addEventListener('click', closeModal);
+                        });
+
+                        // Close when clicking on overlay
+                        modal.addEventListener('click', function (e) {
+                         if (e.target === modal) closeModal();
+                        });
+
+                        // Close on Escape
+                        document.addEventListener('keydown', function (e) {
+                         if (e.key === 'Escape' && modal.style.display === 'flex') {
+                           closeModal();
+                         }
+                        });
+                      })();
+                    </script>
+                </div>
+                
+                <div class="explore-card" data-explore="tools">
+                    <div class="explore-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>ML Tools Hub</h3>
+                    <p>Essential tools and libraries for ML development</p>
+                    <button class="explore-btn" id="open-tools" aria-expanded="false" aria-controls="tools-modal">Discover Tools</button>
+
+                    <!-- Tools Modal -->
+                    <div id="tools-modal" class="tools-modal" role="dialog" aria-modal="true" aria-hidden="true"
+                             style="position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,0.6);z-index:1000;">
+                        <div class="tools-modal-content" style="background:#fff;color:#111;padding:20px;border-radius:8px;max-width:640px;width:92%;box-shadow:0 10px 30px rgba(0,0,0,0.3);">
+                            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+                                <h3 style="margin:0;">ML Tools Hub</h3>
+                                <button class="close-tools" aria-label="Close tools gallery" style="background:transparent;border:none;font-size:20px;cursor:pointer;">&times;</button>
+                            </div>
+
+                            <p style="margin-top:0;margin-bottom:12px;">Open official docs and resources in new tabs to explore and install.</p>
+
+                            <div class="tools-list" style="display:flex;flex-direction:column;gap:8px;">
+                                <a class="explore-btn" href="https://www.tensorflow.org/" target="_blank" rel="noopener noreferrer">TensorFlow — Official Docs</a>
+                                <a class="explore-btn" href="https://pytorch.org/" target="_blank" rel="noopener noreferrer">PyTorch — Official Site</a>
+                                <a class="explore-btn" href="https://scikit-learn.org/" target="_blank" rel="noopener noreferrer">scikit-learn — Documentation</a>
+                                <a class="explore-btn" href="https://numpy.org/" target="_blank" rel="noopener noreferrer">NumPy — Numerical Computing</a>
+                                <a class="explore-btn" href="https://pandas.pydata.org/" target="_blank" rel="noopener noreferrer">Pandas — Data Analysis</a>
+                                <a class="explore-btn" href="https://jupyter.org/" target="_blank" rel="noopener noreferrer">Jupyter — Notebooks</a>
+                                <a class="explore-btn" href="https://colab.research.google.com/" target="_blank" rel="noopener noreferrer">Google Colab — Free GPUs</a>
+                                <a class="explore-btn" href="https://code.visualstudio.com/" target="_blank" rel="noopener noreferrer">VS Code — IDE</a>
+                            </div>
+
+                            <div style="margin-top:16px;text-align:right;">
+                                <button class="explore-btn close-tools" style="margin-left:8px;">Close</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <script>
+                        (function () {
+                            var openBtn = document.getElementById('open-tools');
+                            var modal = document.getElementById('tools-modal');
+                            var closeButtons = modal.querySelectorAll('.close-tools');
+
+                            function openModal() {
+                                modal.style.display = 'flex';
+                                modal.setAttribute('aria-hidden', 'false');
+                                openBtn.setAttribute('aria-expanded', 'true');
+                                if (closeButtons[0]) closeButtons[0].focus();
+                            }
+
+                            function closeModal() {
+                                modal.style.display = 'none';
+                                modal.setAttribute('aria-hidden', 'true');
+                                openBtn.setAttribute('aria-expanded', 'false');
+                                openBtn.focus();
+                            }
+
+                            openBtn.addEventListener('click', function () {
+                                if (modal.style.display === 'flex') closeModal(); else openModal();
+                            });
+
+                            closeButtons.forEach(function (btn) {
+                                btn.addEventListener('click', closeModal);
+                            });
+
+                            modal.addEventListener('click', function (e) {
+                                if (e.target === modal) closeModal();
+                            });
+
+                            document.addEventListener('keydown', function (e) {
+                                if (e.key === 'Escape' && modal.style.display === 'flex') closeModal();
+                            });
+                        })();
+                    </script>
+                </div>
+                
+                <div class="explore-card" data-explore="community">
+                    <div class="explore-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Community Projects</h3>
+                    <p>Showcase of amazing ML projects from our community — browse, share, and contribute.</p>
+
+                    <div class="community-actions" style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;">
+                        <button class="explore-btn" id="browse-projects" aria-expanded="false" aria-controls="projects-modal">Browse Projects</button>
+                        <button class="explore-btn" id="upload-project" aria-expanded="false" aria-controls="upload-modal">Upload Project</button>
+                        <a class="explore-btn" href="https://github.com" target="_blank" rel="noopener noreferrer" title="Open GitHub">View on GitHub</a>
+                    </div>
+
+                    <!-- Projects Modal -->
+                    <div id="projects-modal" role="dialog" aria-modal="true" aria-hidden="true"
+                             style="position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,0.6);z-index:1000;">
+                        <div style="background:#fff;color:#111;padding:18px;border-radius:8px;max-width:800px;width:94%;box-shadow:0 10px 30px rgba(0,0,0,0.3);max-height:80vh;overflow:auto;">
+                            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+                                <h3 style="margin:0;">Community Projects</h3>
+                                <button class="close-projects" aria-label="Close projects" style="background:transparent;border:none;font-size:22px;cursor:pointer;">&times;</button>
+                            </div>
+
+                            <p style="margin-top:0;margin-bottom:12px;">Open projects to view code, demos or GitHub repositories. Submit your own using Upload.</p>
+
+                            <div style="display:flex;gap:8px;margin-bottom:12px;">
+                                <input id="project-search" placeholder="Search projects..." style="flex:1;padding:8px;border:1px solid #ddd;border-radius:4px;" />
+                                <button id="clear-search" style="padding:8px 12px;border-radius:4px;border:1px solid #ddd;background:#f5f5f5;cursor:pointer;">Clear</button>
+                            </div>
+
+                            <div id="projects-list" style="display:flex;flex-direction:column;gap:8px;">
+                                <!-- Example community projects (replace with dynamic content or server-driven list) -->
+                                <a class="explore-btn" href="https://github.com/your-org-or-username/example-project-1" target="_blank" rel="noopener noreferrer">Example: Image Classifier — GitHub</a>
+                                <a class="explore-btn" href="https://github.com/your-org-or-username/example-project-2" target="_blank" rel="noopener noreferrer">Example: Spam Detector — GitHub</a>
+                            </div>
+
+                            <div style="margin-top:14px;text-align:right;">
+                                <button class="explore-btn close-projects" style="margin-left:8px;">Close</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Upload Modal -->
+                    <div id="upload-modal" role="dialog" aria-modal="true" aria-hidden="true"
+                             style="position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,0.6);z-index:1000;">
+                        <div style="background:#fff;color:#111;padding:18px;border-radius:8px;max-width:680px;width:94%;box-shadow:0 10px 30px rgba(0,0,0,0.3);max-height:90vh;overflow:auto;">
+                            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+                                <h3 style="margin:0;">Upload a Project</h3>
+                                <button class="close-upload" aria-label="Close upload" style="background:transparent;border:none;font-size:22px;cursor:pointer;">&times;</button>
+                            </div>
+
+                            <form id="upload-form" style="display:flex;flex-direction:column;gap:10px;">
+                                <input id="proj-title" name="title" placeholder="Project title" required style="padding:8px;border:1px solid #ddd;border-radius:4px;" />
+                                <textarea id="proj-desc" name="description" placeholder="Short description" rows="3" style="padding:8px;border:1px solid #ddd;border-radius:4px;"></textarea>
+                                <input id="proj-repo" name="repo" type="url" placeholder="GitHub repo URL (recommended)" style="padding:8px;border:1px solid #ddd;border-radius:4px;" />
+                                <input id="proj-demo" name="demo" type="url" placeholder="Demo URL (optional)" style="padding:8px;border:1px solid #ddd;border-radius:4px;" />
+                                <input id="proj-file" name="file" type="file" style="padding:6px;border-radius:4px;" />
+                                <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:4px;">
+                                    <button type="button" class="explore-btn close-upload">Cancel</button>
+                                    <button type="submit" class="explore-btn">Submit Project</button>
+                                </div>
+                                <div id="upload-feedback" aria-live="polite" style="color:green;font-size:0.95rem;display:none;"></div>
+                            </form>
+                        </div>
+                    </div>
+
+                    <script>
+                        (function () {
+                            // Elements
+                            var browseBtn = document.getElementById('browse-projects');
+                            var uploadBtn = document.getElementById('upload-project');
+                            var projectsModal = document.getElementById('projects-modal');
+                            var uploadModal = document.getElementById('upload-modal');
+                            var closeProjects = projectsModal.querySelectorAll('.close-projects');
+                            var closeUpload = uploadModal.querySelectorAll('.close-upload');
+                            var projectsList = document.getElementById('projects-list');
+                            var uploadForm = document.getElementById('upload-form');
+                            var uploadFeedback = document.getElementById('upload-feedback');
+                            var searchInput = document.getElementById('project-search');
+                            var clearSearch = document.getElementById('clear-search');
+
+                            function openModal(modal, opener) {
+                                modal.style.display = 'flex';
+                                modal.setAttribute('aria-hidden', 'false');
+                                if (opener) opener.setAttribute('aria-expanded', 'true');
+                                // focus first focusable element
+                                var focusEl = modal.querySelector('input, button, textarea, a');
+                                if (focusEl) focusEl.focus();
+                            }
+                            function closeModal(modal, opener) {
+                                modal.style.display = 'none';
+                                modal.setAttribute('aria-hidden', 'true');
+                                if (opener) opener.setAttribute('aria-expanded', 'false');
+                                if (opener) opener.focus();
+                            }
+
+                            browseBtn.addEventListener('click', function () {
+                                if (projectsModal.style.display === 'flex') closeModal(projectsModal, browseBtn); else openModal(projectsModal, browseBtn);
+                            });
+                            uploadBtn.addEventListener('click', function () {
+                                if (uploadModal.style.display === 'flex') closeModal(uploadModal, uploadBtn); else openModal(uploadModal, uploadBtn);
+                            });
+
+                            closeProjects.forEach(function (btn) { btn.addEventListener('click', function () { closeModal(projectsModal, browseBtn); }); });
+                            closeUpload.forEach(function (btn) { btn.addEventListener('click', function () { closeModal(uploadModal, uploadBtn); }); });
+
+                            // Overlay click to close
+                            projectsModal.addEventListener('click', function (e) { if (e.target === projectsModal) closeModal(projectsModal, browseBtn); });
+                            uploadModal.addEventListener('click', function (e) { if (e.target === uploadModal) closeModal(uploadModal, uploadBtn); });
+
+                            // Escape key closes both
+                            document.addEventListener('keydown', function (e) {
+                                if (e.key === 'Escape') {
+                                    if (projectsModal.style.display === 'flex') closeModal(projectsModal, browseBtn);
+                                    if (uploadModal.style.display === 'flex') closeModal(uploadModal, uploadBtn);
+                                }
+                            });
+
+                            // Simple client-side "upload" handler — this does not send data to a server.
+                            uploadForm.addEventListener('submit', function (e) {
+                                e.preventDefault();
+                                var title = document.getElementById('proj-title').value.trim();
+                                var desc = document.getElementById('proj-desc').value.trim();
+                                var repo = document.getElementById('proj-repo').value.trim();
+                                if (!title) {
+                                    uploadFeedback.style.color = 'crimson';
+                                    uploadFeedback.textContent = 'Please provide a project title.';
+                                    uploadFeedback.style.display = 'block';
+                                    return;
+                                }
+                                // Create a new list item linking to repo if provided, otherwise a placeholder.
+                                var anchor = document.createElement('a');
+                                anchor.className = 'explore-btn';
+                                anchor.target = '_blank';
+                                anchor.rel = 'noopener noreferrer';
+                                anchor.style = 'text-align:left;';
+                                if (repo) {
+                                    anchor.href = repo;
+                                    anchor.textContent = title + ' — View on GitHub';
+                                } else {
+                                    anchor.href = '#';
+                                    anchor.textContent = title + (desc ? ' — ' + desc : ' — (no repo provided)');
+                                    anchor.addEventListener('click', function (ev) { ev.preventDefault(); alert('No external link provided for this project.'); });
+                                }
+                                // prepend newly uploaded project
+                                projectsList.insertBefore(anchor, projectsList.firstChild);
+
+                                uploadFeedback.style.color = 'green';
+                                uploadFeedback.textContent = 'Project added locally. To publish publicly, include a GitHub repo URL.';
+                                uploadFeedback.style.display = 'block';
+
+                                // clear form after short delay and close modal
+                                setTimeout(function () {
+                                    uploadForm.reset();
+                                    uploadFeedback.style.display = 'none';
+                                    closeModal(uploadModal, uploadBtn);
+                                    // ensure projects modal is visible to show the new entry
+                                    openModal(projectsModal, browseBtn);
+                                }, 900);
+                            });
+
+                            // Search/filter in projects list
+                            searchInput.addEventListener('input', function () {
+                                var q = (this.value || '').toLowerCase();
+                                Array.prototype.forEach.call(projectsList.children, function (el) {
+                                    var text = (el.textContent || '').toLowerCase();
+                                    el.style.display = q && text.indexOf(q) === -1 ? 'none' : '';
+                                });
+                            });
+                            clearSearch.addEventListener('click', function () { searchInput.value = ''; searchInput.dispatchEvent(new Event('input')); searchInput.focus(); });
+
+                        })();
+                    </script>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Apply Section -->
+    <section id="apply" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Apply</h2>
+                <p class="section-subtitle">Put your knowledge into practice with real-world projects</p>
+            </div>
+            
+            <div class="projects-grid">
+                <div class="project-card beginner" data-difficulty="beginner">
+                    <div class="project-difficulty">Beginner</div>
+                    <div class="project-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>House Price Prediction</h3>
+                    <p>Build your first regression model to predict house prices using basic features</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Pandas</span>
+                        <span class="tech-tag">Scikit-learn</span>
+                    </div>
+                    <a class="project-btn" href="https://www.kaggle.com/competitions/house-prices-advanced-regression-techniques" target="_blank" rel="noopener noreferrer">Start Project</a>
+                </div>
+                
+                <div class="project-card intermediate" data-difficulty="intermediate">
+                    <div class="project-difficulty">Intermediate</div>
+                    <div class="project-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email Spam Classifier</h3>
+                    <p>Create an intelligent email classifier using NLP techniques</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">NLP</span>
+                        <span class="tech-tag">TF-IDF</span>
+                        <span class="tech-tag">Classification</span>
+                    </div>
+                    <a class="project-btn" href="https://www.kaggle.com/code/balaka18/email-spam-classification" target="_blank" rel="noopener noreferrer">Start Project</a>
+                </div>
+                
+                <div class="project-card advanced" data-difficulty="advanced">
+                    <div class="project-difficulty">Advanced</div>
+                    <div class="project-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Neural Network from Scratch</h3>
+                    <p>Implement a neural network without frameworks to understand the fundamentals</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">NumPy</span>
+                        <span class="tech-tag">Mathematics</span>
+                        <span class="tech-tag">Deep Learning</span>
+                    </div>
+                    <a class="project-btn" href="https://github.com/lionelmessi6410/Neural-Networks-from-Scratch" target="_blank" rel="noopener noreferrer">Start Project</a>
+                </div>
+                
+                <div class="project-card expert" data-difficulty="expert">
+                    <div class="project-difficulty">Expert</div>
+                    <div class="project-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Computer Vision App</h3>
+                    <p>Build a complete computer vision application with real-time processing</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">OpenCV</span>
+                        <span class="tech-tag">TensorFlow</span>
+                        <span class="tech-tag">Flask</span>
+                    </div>
+                    <a class="project-btn" href="https://learn.microsoft.com/en-us/training/paths/create-computer-vision-solutions-azure-ai/" target="_blank" rel="noopener noreferrer">Start Project</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Progress Section -->
+    <section id="progress" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Your Progress</h2>
+                <p class="section-subtitle">Track your machine learning journey</p>
+            </div>
+            
+            <div class="progress-dashboard">
+                <div class="progress-stats">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>0</h3>
+                            <p>Lessons Completed</p>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-project-diagram"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>0</h3>
+                            <p>Projects Finished</p>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>0</h3>
+                            <p>Achievements</p>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>0h</h3>
+                            <p>Time Spent</p>
+                        </div>
+                    </div>
+                </div>
+                                
+                <div class="achievements">
+                    <h3>Achievements</h3>
+                    <div class="achievement-grid">
+                        <div class="achievement locked">
+                            <i class="fas fa-baby"></i>
+                            <span>First Steps</span>
+                        </div>
+                        <div class="achievement locked">
+                            <i class="fas fa-database"></i>
+                            <span>Data Master</span>
+                        </div>
+                        <div class="achievement locked">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>ML Scholar</span>
+                        </div>
+                        <div class="achievement locked">
+                            <i class="fas fa-project-diagram"></i>
+                            <span>Project Pioneer</span>
+                        </div>
+                        <div class="achievement locked">
+                            <i class="fas fa-brain"></i>
+                            <span>Neural Navigator</span>
+                        </div>
+                        <div class="achievement locked">
+                            <i class="fas fa-crown"></i>
+                            <span>ML Master</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Story Section -->
+    <section id="story" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">The Neural Core Protocol</h2>
+                <p class="section-subtitle">A text-based interactive adventure. Save the system, learn the code.</p>
+            </div>
+
+            <div id="game-terminal">
+                <div class="terminal-header">
+                    <div class="terminal-buttons">
+                        <span class="btn-dot red"></span>
+                        <span class="btn-dot yellow"></span>
+                        <span class="btn-dot green"></span>
+                    </div>
+                    <div class="terminal-title">SYS.ADMIN // ML_MASTERY_CORE</div>
+                </div>
+                
+                <div class="terminal-screen" id="terminal-screen">
+                    <div id="scene-visual" class="scene-visual">
+                        <div class="scan-line"></div>
+                        <div id="visual-content"></div>
+                    </div>
+                    
+                    <div id="minigame-container" style="display:none;"></div>
+
+                    <div class="terminal-output" id="story-text">
+                        Initializing system...<br>
+                        > User detected.<br>
+                        > Loading narrative modules...
+                    </div>
+                </div>
+
+                <div class="terminal-controls" id="story-controls">
+                    <button class="game-btn" onclick="startGame()">Initialize Sequence</button>
+                </div>
+                
+                <div class="player-stats" id="player-stats" style="display:none;">
+                    <div class="stat-box">
+                        <label>Integrity</label>
+                        <div class="bar-container"><div class="bar-fill" id="hp-bar" style="width: 100%"></div></div>
+                    </div>
+                    <div class="stat-box">
+                        <label>Data Collected</label>
+                        <span id="data-score">0</span> TB
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-brain"></i>
+                        <span>ML Mastery</span>
+                    </div>
+                    <div class="footer-divider"></div>
+                    <p>Empowering the next generation of AI practitioners through comprehensive, hands-on machine learning education.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#learn">Learn</a></li>
+                        <li><a href="#explore">Explore</a></li>
+                        <li><a href="#apply">Apply</a></li>
+                        <li><a href="#progress">Progress</a></li>
+                        <li><a href="#story">Story</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Community</a></li>
+                        <li><a href="#">Support</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-discord"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 ML Mastery. All rights reserved. Built for learning, designed for success.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for Topics -->
+    <div id="topicModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-header">
+                <h2 id="modalTitle">Topic Title</h2>
+            </div>
+            <div class="modal-body">
+                <div id="modalContent">
+                    <!-- Topic content will be loaded here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
